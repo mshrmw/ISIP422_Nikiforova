@@ -5,8 +5,15 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:ISIP422_Nikiforova"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="Учёт товаров в магазине" Height="450" Width="800">
     <Grid>
-        
+        <DataGrid Margin="10,10,10,185"/>
+        <Button Content="Button" HorizontalAlignment="Left" Margin="38,286,0,0" VerticalAlignment="Top" Height="38" Width="129"/>
+        <Button Content="Button" HorizontalAlignment="Left" Margin="38,342,0,0" VerticalAlignment="Top" Height="38" Width="129"/>
+        <Button Content="Button" HorizontalAlignment="Left" Margin="225,286,0,0" VerticalAlignment="Top" Height="38" Width="129"/>
+        <Button Content="Button" HorizontalAlignment="Left" Margin="225,342,0,0" VerticalAlignment="Top" Height="38" Width="129"/>
+        <Button Content="Button" HorizontalAlignment="Left" Margin="412,286,0,0" VerticalAlignment="Top" Height="38" Width="129"/>
+
     </Grid>
+
 </Window>
